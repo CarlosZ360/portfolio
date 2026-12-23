@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Carlos Zarate Luque's software engineering portfolio: Lex Bolivia, StoryVerse, and FlowStock. Applied AI, microservices, and inventory workflows tested on PostgreSQL.">
+  <meta name="theme-color" content="#101821">
+  <title>Carlos Zarate Luque | Software Engineering Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="alternate" hreflang="es" href="index.html">
+</head>
+<body id="top">
+  <a class="skip" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top"><span class="monogram" aria-hidden="true">CZ</span><span>Carlos Zarate Luque</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <div class="language-switch" role="group" aria-label="Portfolio language">
+          <a href="index.html" hreflang="es" lang="es" aria-label="Ver portafolio en español">ES</a>
+          <span lang="en" aria-current="page" aria-label="English">EN</span>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" aria-labelledby="title">
+      <div class="container hero-inner">
+        <p class="eyebrow hero-label">Software Engineer <span>·</span> La Paz, Bolivia</p>
+        <h1 id="title">I build software<br class="hero-break"> <em>end to end.</em></h1>
+        <p class="hero-copy">I build full-stack applications, from interfaces and APIs to databases and deployment. My work includes an AI legal research assistant, a social reading platform, and a system for requesting, reserving, and shipping stock.</p>
+        <a class="button" href="#projects">Explore my projects</a>
+        <dl class="hero-meta">
+          <div><dt>Applied AI</dt><dd>Python · FastAPI · RAG</dd></div>
+          <div><dt>Web applications</dt><dd>React · Angular · TypeScript</dd></div>
+          <div><dt>Infrastructure</dt><dd>AWS · Docker · CI/CD</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="projects container" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading">
+        <p class="eyebrow">Portfolio</p>
+        <h2 id="projects-title">Selected projects</h2>
+      </div>
+
+      <div class="project-grid">
+        <article class="project lex" aria-labelledby="lex-title">
+          <div class="project-visual lex-visual" aria-label="Lex Bolivia workflow: the assistant retrieves relevant documents before generating an answer with citations." role="img">
+            <div class="visual-caption" aria-hidden="true"><span>Answers backed by sources</span><span>Workflow</span></div>
+            <div class="visual-flow" aria-hidden="true">
+              <div class="flow-step"><span>Input</span><strong>Question</strong></div>
+              <div class="flow-step"><span>Search</span><strong>Documents</strong></div>
+              <div class="flow-step"><span>Output</span><strong>Cited answer</strong></div>
+            </div>
+          </div>
+          <div class="project-body">
+            <p class="eyebrow project-type">Independent project · MVP in development</p>
+            <h3 id="lex-title">Lex Bolivia</h3>
+            <p class="project-intro">A legal research assistant that retrieves documents and cites its sources. It retains conversation context so users can ask follow-up questions.</p>
+            <ul class="tags" aria-label="Lex Bolivia technologies"><li>FastAPI</li><li>React</li><li>PostgreSQL</li><li>RAG</li><li>Pytest</li></ul>
+            <details>
+              <summary>My contribution and technical decisions</summary>
+              <dl class="case-details">
+                <dt>What I built</dt>
+                <dd>I built the chat interface with React and TypeScript, developed the Python and FastAPI backend, and integrated the OpenAI API.</dd>
+                <dt>How I grounded the answers</dt>
+                <dd>I implemented hybrid search with PostgreSQL and pgvector to retrieve relevant documents before generating an answer. The assistant cites the retrieved sources and stores context for follow-up questions.</dd>
+                <dt>How I tested it</dt>
+                <dd>I validated inputs with Pydantic and used Pytest to check initial queries, rephrased questions, and follow-ups.</dd>
+              </dl>
+            </details>
+          </div>
+        </article>
+
+        <article class="project story" aria-labelledby="story-title">
+          <div class="project-visual story-visual" aria-label="StoryVerse architecture: the Angular frontend reaches the story and user services through an API gateway." role="img">
+            <div class="visual-caption" aria-hidden="true"><span>Publishing and reading</span><span>Architecture</span></div>
+            <div class="visual-flow" aria-hidden="true">
+              <div class="flow-step"><span>Frontend</span><strong>Angular</strong></div>
+              <div class="flow-step"><span>Routing</span><strong>Gateway</strong></div>
+              <div class="flow-step"><span>Services</span><strong>Stories · Users</strong></div>
+            </div>
+          </div>
+          <div class="project-body">
+            <p class="eyebrow project-type">University team project · 2023</p>
+            <h3 id="story-title">StoryVerse</h3>
+            <p class="project-intro">A social reading platform where users publish stories chapter by chapter, discover new works, and leave comments. My full-stack contribution focused on the story module.</p>
+            <ul class="tags" aria-label="StoryVerse technologies"><li>Kotlin</li><li>Spring Boot</li><li>Angular</li><li>Docker</li><li>AWS</li></ul>
+            <details>
+              <summary>My contribution and the team's architecture</summary>
+              <dl class="case-details">
+                <dt>My contribution</dt>
+                <dd>I worked on the Angular and TypeScript frontend and the Kotlin and Spring Boot backend, primarily in the story module. My work covered both the interface and the services behind it.</dd>
+                <dt>How the team organized the application</dt>
+                <dd>We separated stories and users into services backed by PostgreSQL. Spring Cloud Gateway routed requests, Eureka handled service discovery, and Keycloak managed identity.</dd>
+                <dt>Project infrastructure</dt>
+                <dd>The project used Docker and AWS Lambda functions integrated with S3 for files, SES for email, and DynamoDB for notifications.</dd>
+              </dl>
+            </details>
+          </div>
+        </article>
+
+        <article class="project flowstock" id="flowstock" aria-labelledby="flow-title">
+          <div class="project-body flow-header">
+            <p class="eyebrow project-type">Portfolio project · Local demo</p>
+            <h3 id="flow-title">FlowStock</h3>
+            <p class="project-intro">An inventory and replenishment system for two branches and a central warehouse. Branches request supplies, Operations approves requests and reserves stock, and the warehouse confirms shipment. Cancelling an approved request before shipment releases its reservation.</p>
+            <ul class="tags" aria-label="FlowStock technologies"><li>Java 21</li><li>Spring Boot</li><li>React</li><li>TypeScript</li><li>PostgreSQL</li><li>JUnit</li><li>Docker</li></ul>
+            <p class="demo-language">The screenshots below show the original Spanish-language demo.</p>
+          </div>
+
+          <div class="flow-gallery" aria-label="FlowStock screenshots with demonstration data">
+            <figure>
+              <a class="capture-link" href="flowstock-despacho.jpg" aria-label="Open the full shipment history screenshot"><img src="flowstock-despacho.jpg" alt="Spanish demo screenshot of the request history: creation, approval, and shipment of four paper cups." width="507" height="483" loading="lazy"></a>
+              <figcaption><strong>Shipment confirmed.</strong> The audit trail preserves the original approval and records who confirmed the shipment of four units.</figcaption>
+            </figure>
+            <figure>
+              <a class="capture-link" href="flowstock-inventario.jpg" aria-label="Open the full inventory screenshot after shipment"><img src="flowstock-inventario.jpg" alt="Spanish demo screenshot of the inventory after shipment: one paper cup on hand, zero reserved, and one available." width="1184" height="407" loading="lazy"></a>
+              <figcaption><strong>Inventory after shipment.</strong> The demo began with five units on hand and four reserved. After shipment, one unit remained on hand and available, with none reserved.</figcaption>
+            </figure>
+          </div>
+
+          <section class="flow-evidence" aria-labelledby="flow-test">
+            <p class="eyebrow">Integration test</p>
+            <h4 id="flow-test">Retrying a shipment does not deduct stock twice</h4>
+            <p>In a separate integration test against a real PostgreSQL instance, we sent the same confirmation for a four-unit shipment twice. The second call returned the already-shipped request without updating inventory or adding a duplicate audit entry.</p>
+            <table class="stock-proof">
+              <thead><tr><th scope="col">Test step</th><th scope="col">On hand</th><th scope="col" aria-label="Reserved"><span class="proof-wide">Reserved</span><span class="proof-short" aria-hidden="true">Res.</span></th><th scope="col" aria-label="Available"><span class="proof-wide">Available</span><span class="proof-short" aria-hidden="true">Avail.</span></th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Before shipment</th><td>10</td><td>7</td><td>3</td></tr>
+                <tr><th scope="row">First confirmation</th><td>6</td><td>3</td><td>3</td></tr>
+                <tr><th scope="row">Retry</th><td>6</td><td>3</td><td>3</td></tr>
+              </tbody>
+            </table>
+            <p class="proof-note">The remaining three reserved units belong to another request. We also tested a shipment and a cancellation running at the same time against the same request: only one of them changed the inventory.</p>
+            <details>
+              <summary>How I prevented double deductions</summary>
+              <div class="case-details"><p>The backend locks the request row before processing it. It closes the active reservation, updates inventory, and writes the audit event in a single transaction. If the request has already shipped, the API returns its existing state without modifying stock. The nine integration tests also cover permissions, cancellations, and concurrent stock requests.</p></div>
+            </details>
+          </section>
+        </article>
+      </div>
+    </section>
+
+    <section class="profile" id="about" aria-labelledby="about-title">
+      <div class="container profile-inner">
+        <div>
+          <p class="eyebrow">About me</p>
+          <h2 id="about-title">From the user workflow<br> to the services behind it.</h2>
+        </div>
+        <div class="profile-copy">
+          <p>I hold a degree in Systems Engineering from Universidad Católica Boliviana. My experience spans full-stack development, REST API design, relational databases, and deployments on AWS.</p>
+          <p>I’m interested in teams that build useful products and are deliberate about how they test and maintain the software they ship.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner"><span>Carlos Zarate Luque · Software Engineering</span><a href="#top">Back to top</a></div>
+  </footer>
+</body>
+</html>

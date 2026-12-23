@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portafolio de Carlos Zarate Luque: Lex Bolivia, StoryVerse y FlowStock. IA aplicada, microservicios e inventario con pruebas de integración.">
+  <meta name="theme-color" content="#101821">
+  <title>Carlos Zarate Luque | Portafolio de ingeniería de software</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="alternate" hreflang="en" href="en.html">
+</head>
+<body id="inicio">
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio"><span class="monogram" aria-hidden="true">CZ</span><span>Carlos Zarate Luque</span></a>
+      <nav aria-label="Navegación principal">
+        <a href="#proyectos">Proyectos</a>
+        <a href="#perfil">Perfil</a>
+        <div class="language-switch" role="group" aria-label="Idioma del portafolio">
+          <span lang="es" aria-current="page" aria-label="Español">ES</span>
+          <a href="en.html" hreflang="en" lang="en" aria-label="View portfolio in English">EN</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero" aria-labelledby="titulo">
+      <div class="container hero-inner">
+        <p class="eyebrow hero-label">Ingeniero de Sistemas <span>·</span> La Paz, Bolivia</p>
+        <h1 id="titulo">Desarrollo software<br class="hero-break"> <em>de punta a punta.</em></h1>
+        <p class="hero-copy">Construyo aplicaciones full stack, desde la interfaz y las APIs hasta los datos y el despliegue. Aquí muestro tres proyectos: un asistente jurídico con IA, una plataforma de lectura social y un sistema de abastecimiento con reservas de stock.</p>
+        <a class="button" href="#proyectos">Explorar mis proyectos</a>
+        <dl class="hero-meta">
+          <div><dt>IA aplicada</dt><dd>Python · FastAPI · RAG</dd></div>
+          <div><dt>Aplicaciones web</dt><dd>React · Angular · TypeScript</dd></div>
+          <div><dt>Infraestructura</dt><dd>AWS · Docker · CI/CD</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="projects container" id="proyectos" aria-labelledby="proyectos-titulo">
+      <div class="section-heading">
+        <p class="eyebrow">Portafolio</p>
+        <h2 id="proyectos-titulo">Proyectos seleccionados</h2>
+      </div>
+
+      <div class="project-grid">
+        <article class="project lex" aria-labelledby="lex-titulo">
+          <div class="project-visual lex-visual" aria-label="Esquema de Lex Bolivia: una consulta pasa por recuperación documental antes de producir una respuesta con fuentes" role="img">
+            <div class="visual-caption" aria-hidden="true"><span>Consulta con respaldo</span><span>Esquema funcional</span></div>
+            <div class="visual-flow" aria-hidden="true">
+              <div class="flow-step"><span>Entrada</span><strong>Pregunta</strong></div>
+              <div class="flow-step"><span>Búsqueda</span><strong>Documentos</strong></div>
+              <div class="flow-step"><span>Salida</span><strong>Respuesta citada</strong></div>
+            </div>
+          </div>
+          <div class="project-body">
+            <p class="eyebrow project-type">Proyecto independiente · MVP en evolución</p>
+            <h3 id="lex-titulo">Lex Bolivia</h3>
+            <p class="project-intro">Asistente de investigación jurídica que recupera documentos y responde con referencias a las fuentes. Mantiene el contexto cuando el usuario hace una pregunta de seguimiento.</p>
+            <ul class="tags" aria-label="Tecnologías de Lex Bolivia"><li>FastAPI</li><li>React</li><li>PostgreSQL</li><li>RAG</li><li>Pytest</li></ul>
+            <details>
+              <summary>Mi aporte y decisiones técnicas</summary>
+              <dl class="case-details">
+                <dt>Qué construí</dt>
+                <dd>Implementé la interfaz conversacional con React y TypeScript, el backend con Python y FastAPI y la integración con la API de OpenAI.</dd>
+                <dt>Cómo respaldé las respuestas</dt>
+                <dd>Integré búsqueda híbrida con PostgreSQL y pgvector para recuperar documentos antes de generar la respuesta. Incorporé referencias al material recuperado y persistencia del contexto de conversación.</dd>
+                <dt>Cómo lo probé</dt>
+                <dd>Validé entradas con Pydantic y usé Pytest para probar consultas, reformulaciones y preguntas de seguimiento.</dd>
+              </dl>
+            </details>
+          </div>
+        </article>
+
+        <article class="project story" aria-labelledby="story-titulo">
+          <div class="project-visual story-visual" aria-label="Esquema de StoryVerse: el frontend Angular accede mediante un gateway a los servicios de historias y usuarios" role="img">
+            <div class="visual-caption" aria-hidden="true"><span>Publicación y lectura</span><span>Esquema de arquitectura</span></div>
+            <div class="visual-flow" aria-hidden="true">
+              <div class="flow-step"><span>Frontend</span><strong>Angular</strong></div>
+              <div class="flow-step"><span>Rutas</span><strong>Gateway</strong></div>
+              <div class="flow-step"><span>Servicios</span><strong>Historias · Usuarios</strong></div>
+            </div>
+          </div>
+          <div class="project-body">
+            <p class="eyebrow project-type">Proyecto universitario en equipo · 2023</p>
+            <h3 id="story-titulo">StoryVerse</h3>
+            <p class="project-intro">Plataforma de lectura social para publicar historias por capítulos, descubrir obras y compartir comentarios. Mi aporte full stack se concentró en el módulo de historias.</p>
+            <ul class="tags" aria-label="Tecnologías de StoryVerse"><li>Kotlin</li><li>Spring Boot</li><li>Angular</li><li>Docker</li><li>AWS</li></ul>
+            <details>
+              <summary>Mi aporte y arquitectura del equipo</summary>
+              <dl class="case-details">
+                <dt>Mi contribución</dt>
+                <dd>Trabajé en el frontend con Angular y TypeScript y en el backend con Kotlin y Spring Boot, principalmente en el módulo de historias. Mi trabajo abarcó tanto la interfaz como los servicios que la respaldan.</dd>
+                <dt>Cómo se organizó la aplicación</dt>
+                <dd>El equipo separó historias y usuarios en servicios con PostgreSQL. Spring Cloud Gateway dirigía las solicitudes y Eureka registraba los servicios. Keycloak gestionaba la identidad.</dd>
+                <dt>Infraestructura del proyecto</dt>
+                <dd>El proyecto incluyó Docker y funciones de AWS Lambda integradas con S3 para archivos, SES para correo y DynamoDB para notificaciones.</dd>
+              </dl>
+            </details>
+          </div>
+        </article>
+
+        <article class="project flowstock" id="flowstock" aria-labelledby="flow-titulo">
+          <div class="project-body flow-header">
+            <p class="eyebrow project-type">Proyecto de portafolio · Demo local</p>
+            <h3 id="flow-titulo">FlowStock</h3>
+            <p class="project-intro">Sistema de abastecimiento para dos sucursales y un almacén central. Las sucursales solicitan productos, Operaciones aprueba y reserva las unidades, y Almacén confirma su salida. Si se cancela una solicitud aprobada antes del despacho, las unidades vuelven a estar disponibles.</p>
+            <ul class="tags" aria-label="Tecnologías de FlowStock"><li>Java 21</li><li>Spring Boot</li><li>React</li><li>TypeScript</li><li>PostgreSQL</li><li>JUnit</li><li>Docker</li></ul>
+          </div>
+
+          <div class="flow-gallery" aria-label="Capturas de FlowStock con datos de demostración">
+            <figure>
+              <a class="capture-link" href="flowstock-despacho.jpg" aria-label="Abrir captura completa del historial del despacho"><img src="flowstock-despacho.jpg" alt="Detalle de la solicitud despachada: el historial registra su creación, la aprobación y la salida de cuatro vasos de cartón." width="507" height="483" loading="lazy"></a>
+              <figcaption><strong>Despacho confirmado.</strong> El historial conserva la aprobación original y registra quién confirmó la salida de las cuatro unidades.</figcaption>
+            </figure>
+            <figure>
+              <a class="capture-link" href="flowstock-inventario.jpg" aria-label="Abrir captura completa del inventario tras el despacho"><img src="flowstock-inventario.jpg" alt="Inventario de la demo después del despacho: vasos de cartón con una unidad física, cero reservadas y una disponible." width="1184" height="407" loading="lazy"></a>
+              <figcaption><strong>Inventario después del despacho.</strong> La demo partió de cinco unidades físicas y cuatro reservadas. Quedó una física, cero reservadas y una disponible.</figcaption>
+            </figure>
+          </div>
+
+          <section class="flow-evidence" aria-labelledby="flow-prueba">
+            <p class="eyebrow">Prueba de integración</p>
+            <h4 id="flow-prueba">Un reintento no vuelve a descontar stock</h4>
+            <p>En una prueba separada de la demo, enviamos dos veces la confirmación del mismo despacho de cuatro unidades contra PostgreSQL real. La segunda llamada devolvió la solicitud ya despachada, sin un nuevo movimiento ni una segunda entrada en el historial.</p>
+            <table class="stock-proof">
+              <thead><tr><th scope="col">Paso de la prueba</th><th scope="col" aria-label="Físicas"><span class="proof-wide">Físicas</span><span class="proof-short" aria-hidden="true">Fís.</span></th><th scope="col" aria-label="Reservadas"><span class="proof-wide">Reservadas</span><span class="proof-short" aria-hidden="true">Res.</span></th><th scope="col" aria-label="Disponibles"><span class="proof-wide">Disponibles</span><span class="proof-short" aria-hidden="true">Disp.</span></th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Antes del despacho</th><td>10</td><td>7</td><td>3</td></tr>
+                <tr><th scope="row">Primer envío</th><td>6</td><td>3</td><td>3</td></tr>
+                <tr><th scope="row">Reintento</th><td>6</td><td>3</td><td>3</td></tr>
+              </tbody>
+            </table>
+            <p class="proof-note">Las tres unidades que siguen reservadas pertenecen a otra solicitud. También comprobamos que, si se intenta despachar y cancelar la misma solicitud al mismo tiempo, solo una acción cambia el inventario.</p>
+            <details>
+              <summary>Cómo implementé el control</summary>
+              <div class="case-details"><p>El backend bloquea la fila de la solicitud antes de actuar. Cierra la reserva activa, actualiza el inventario y escribe el historial en una sola transacción. Si la solicitud ya está despachada, devuelve el estado existente sin modificar el stock. El conjunto de nueve pruebas de integración también cubre permisos, cancelaciones y pedidos simultáneos.</p></div>
+            </details>
+          </section>
+        </article>
+      </div>
+    </section>
+
+    <section class="profile" id="perfil" aria-labelledby="perfil-titulo">
+      <div class="container profile-inner">
+        <div>
+          <p class="eyebrow">Perfil profesional</p>
+          <h2 id="perfil-titulo">Del flujo de usuario<br> al servicio que lo sostiene.</h2>
+        </div>
+        <div class="profile-copy">
+          <p>Soy ingeniero de sistemas, titulado por la Universidad Católica Boliviana. Mi experiencia combina desarrollo full stack, diseño de APIs REST, bases de datos relacionales y despliegues en AWS.</p>
+          <p>Me interesan los equipos que construyen productos útiles y hacen explícito cómo se prueba y se mantiene el software que entregan.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner"><span>Carlos Zarate Luque · Ingeniería de software</span><a href="#inicio">Volver al inicio</a></div>
+  </footer>
+</body>
+</html>
